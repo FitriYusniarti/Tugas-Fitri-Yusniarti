@@ -1,0 +1,6 @@
+print("nama saya Risya Deviyanti")
+print("saya berasal dari PangkalPinang")
+print("umur saya 17 Tahun ")
+Print("hobi saya jalan-jalan")
+print("saya 2 bersaudara")
+print("cita-cita saya menjadi pengusaha")
